@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css?family=Montserrat:700,400&display=swap');
+
+body {
+  background: linear-gradient(135deg, #0074D9 70%, #001F3F 100%);
+  color: #fff;
+  font-family: 'Montserrat', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background-image: url('https://www.transparenttextures.com/patterns/diamond-upholstery.png');
+}
+
+.cv-container {
+  max-width: 700px;
+  margin: 40px auto;
+  background: rgba(0,0,0,0.15);
+  border-radius: 20px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+  padding: 32px 40px;
+}
+
+.title {
+  font-size: 3em;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+  text-align: center;
+  text-shadow: 2px 2px 8px #001F3F;
+}
+
+.section {
+  margin-bottom: 32px;
+  padding: 20px;
+  border-radius: 18px;
+  background: rgba(0,116,217,0.15);
+  box-shadow: 0 2px 8px rgba(0,31,63,0.15);
+  transition: background 0.3s;
+}
+
+.section:hover {
+  background: rgba(0,116,217,0.35);
+}
+
+.section-title {
+  font-size: 1.4em;
+  color: #39CCCC;
+  font-weight: 700;
+  margin-bottom: 12px;
+  text-shadow: 1px 1px 2px #001F3F;
+}
+
+ul {
+  padding-left: 24px;
+}
+
+li {
+  margin-bottom: 8px;
+}

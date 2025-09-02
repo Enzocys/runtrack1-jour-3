@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Ben Amor Amir - Présentation</title>
+  <link id="theme-style" rel="stylesheet" href="bbt.css">
+  <script>
+    function switchStyle() {
+      const seconds = Math.floor(Date.now() / 1000);
+      const styleFile = (Math.floor(seconds / 30) % 2 === 0) ? 'bbt.css' : 'bbt2.css';
+      document.getElementById('theme-style').setAttribute('href', styleFile);
+    }
+    switchStyle();
+    setInterval(switchStyle, 1000);
+  </script>
+</head>
+<body>
+  <div class="cv-container">
+    <div id="currentTime" style="margin-bottom:20px; font-weight:bold;"></div>
+    <h1 class="title">Ben Amor Amir</h1>
+    <p><strong>Âge :</strong> 32 ans</p>
+    <p><strong>Adresse :</strong> Marseille</p>
+
+    <div class="section">
+      <div class="section-title">Profil</div>
+      <p>
+        Je suis une personne compétente, sérieuse et impliquée, passionné par le développement web et les nouvelles technologies.
+      </p>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Centres d'intérêt</div>
+      <ul>
+        <li>Regarder des films</li>
+        <li>Jeux vidéo</li>
+        <li>Musique</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Compétences</div>
+      <ul>
+        <li>Développeur Fullstack</li>
+        <li>HTML, CSS, JavaScript, Node.js</li>
+        <li>Sérieux, compétent, autonome</li>
+      </ul>
+    </div>
+  </div>
+  <script>
+    function showTime() {
+      document.getElementById('currentTime').innerHTML = new Date().toLocaleString();
+    }
+    showTime();
+    setInterval(showTime, 1000);
+  </script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+h1{
+    border-width:1px;
+ border-style:dotted;
+ border-color:black;
+}
+body {
+  background-image: url(img3.jpg),url(img3.jpg);
+  background-position:  -13% center, center right;
+  
+}

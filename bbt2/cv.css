@@ -1,0 +1,19 @@
+h1 {
+    font-family: Helvetica, sans-serif;
+    text-align: center;
+    color: rgb(27, 18, 8);
+    font-size: 50px;
+}
+body {
+    background: linear-gradient(135deg, #181919 70%, #3e4a57 100%);
+    color: rgb(255, 128, 0);
+    font-family: Helvetica, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 10;
+    min-height: 100vh;
+     .cv-container { max-width: 700px; margin: auto; background: #f9f9f9; padding: 30px; border-radius: 8px; }
+    .section { margin-bottom: 25px; }
+    .section-title { color: #2a2d3e; font-size: 1.3em; border-bottom: 1px solid #ddd; margin-bottom: 10px; }
+    ul { padding-left: 20px; }
+}

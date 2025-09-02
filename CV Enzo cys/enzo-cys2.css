@@ -1,0 +1,60 @@
+body {
+  background: linear-gradient(120deg, #2ECC40 60%, #B8E994 100%);
+  color: #222;
+  font-family: Georgia, 'Times New Roman', serif;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background-image: url('https://www.transparenttextures.com/patterns/green_gobbler.png');
+}
+
+.cv-container {
+  max-width: 700px;
+  margin: 40px auto;
+  background: rgba(255,255,255,0.85);
+  border-radius: 32px;
+  box-shadow: 0 4px 20px rgba(44,204,64,0.08);
+  padding: 36px 44px;
+}
+
+.title {
+  font-size: 2.8em;
+  font-family: 'Georgia', serif;
+  color: #218c36;
+  text-align: center;
+  margin-bottom: 16px;
+  text-shadow: 1px 2px 0 #b8e994;
+}
+
+.section {
+  margin-bottom: 30px;
+  padding: 20px;
+  border-radius: 28px;
+  background: rgba(46,204,64,0.10);
+  box-shadow: 0 2px 8px rgba(34,139,34,0.10);
+  transition: box-shadow 0.3s, background 0.3s;
+  float: none;
+  clear: both;
+}
+
+.section:hover {
+  box-shadow: 0 6px 20px rgba(34,139,34,0.20);
+  background: rgba(46,204,64,0.20);
+}
+
+.section-title {
+  font-size: 1.3em;
+  color: #145a32;
+  font-weight: bold;
+  margin-bottom: 10px;
+  font-family: 'Georgia', serif;
+  text-shadow: 1px 2px 0 #b8e994;
+}
+
+ul {
+  padding-left: 26px;
+}
+
+li {
+  margin-bottom: 8px;
+}

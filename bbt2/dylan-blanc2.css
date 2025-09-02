@@ -1,0 +1,79 @@
+h1 { 
+    text-align: left;
+    color: ;
+    font-size: 50px;
+}
+
+
+h2 { 
+    text-align: left;
+    color:blue ;
+    font-size: 35px;
+}
+
+
+.preums {
+    color: gold;
+    font-size: 33px;
+}
+
+.lys {
+
+}
+
+ol {
+    font-size: 20px;
+}
+
+
+li {
+    font: 30px;
+}
+
+.redi1 {
+    text-align: right;
+    font-size: 10px;
+}
+
+.grtxt {
+    text-align: center;
+    font-size: 30px;
+}
+
+.blue {
+
+    color:blue;
+    text-align: ;
+    font-size: 30px;
+
+}
+
+.blackitalic {
+
+    color:black;
+    text-align: left;
+    font-size: 20px;
+
+}
+
+.droite {
+    text-align: right;
+    font-size: 20px;
+    padding-right: ;
+}
+
+.centre {
+    color:black;
+    text-align: left;
+    font-size: 20px;
+    position: relative;
+    bottom: 170px;
+}
+
+h3 { 
+    text-align: left;
+    color:blue ;
+    font-size: 35px;
+    position: relative;
+    bottom: 170px;
+}
